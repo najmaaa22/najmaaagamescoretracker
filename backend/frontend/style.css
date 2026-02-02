@@ -1,0 +1,11 @@
+body { font-family: Arial; margin: 20px; background: #f4f4f4; }
+h1 { color: #333; }
+table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+th, td { border: 1px solid #ccc; padding: 10px; text-align: left; }
+th { background-color: #eee; }
+form { margin-top: 20px; }
+input, button, select { padding: 10px; margin: 5px 0; width: 100%; max-width: 300px; }
+button { cursor: pointer; background-color: #28a745; color: white; border: none; }
+button:hover { background-color: #218838; }
+.error { color: red; margin-top: 10px; }
+.highest { background-color: #ffd700; } /* highlight top score */

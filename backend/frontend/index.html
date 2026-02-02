@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LocalScore: Game Score Tracker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1> Game Score Tracker</h1>
+
+<form id="scoreForm">
+  <input type="text" id="game" placeholder="Game Name" required>
+  <input type="text" id="player" placeholder="Player Name" required>
+  <input type="number" id="score" placeholder="Score" required>
+  <button type="submit">Add Score</button>
+</form>
+
+<div id="error" class="error"></div>
+
+<label for="sortSelect">Sort By:</label>
+<select id="sortSelect">
+  <option value="none">None</option>
+  <option value="game">Game</option>
+  <option value="player">Player</option>
+  <option value="score">Score</option>
+</select>
+
+<table id="scoreTable">
+  <thead>
+    <tr><th>ID</th><th>Game</th><th>Player</th><th>Score</th></tr>
+  </thead>
+  <tbody></tbody>
+</table>
+
+<script src="script.js"></script>
+</body>
+</html>
